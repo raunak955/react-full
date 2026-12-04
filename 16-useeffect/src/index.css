@@ -1,0 +1,24 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body{
+  height: 100%;
+  width: 100%;
+}
+
+button{
+  padding: 10px 30px;
+  background-color: red;
+  border:none;
+  border-radius: 20px;
+  color: black;
+  font-weight: bold;
+  margin: 2px;
+}
+
+button:hover{
+  background-color: rgb(234, 56, 56);
+}
